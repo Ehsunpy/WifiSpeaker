@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#050811" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>اسپیکر وای‌فای</title>
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <main class="app-card">
+    <header class="header">
+      <div class="brand">
+        <img src="/static/icon.svg" alt="Speaker" />
+        <h1>اسپیکر وای‌فای</h1>
+      </div>
+      <div id="statusPill" class="status-pill">
+        <span class="status-dot"></span>
+        <span id="statusText">آماده اتصال</span>
+      </div>
+    </header>
+
+    <section class="power-wrap">
+      <button id="powerBtn" class="power-btn" type="button">
+        <span class="power-icon" id="powerIcon">🔊</span>
+        <span class="power-label" id="powerLabel">شروع پخش</span>
+      </button>
+    </section>
+
+    <canvas id="vizCanvas" class="viz-canvas" width="360" height="48"></canvas>
+
+    <section class="control-group">
+      <div class="control-row">
+        <span>تقویت و حجم صدا</span>
+        <span id="volText">100%</span>
+      </div>
+      <input id="volSlider" type="range" min="0" max="200" value="100" />
+      <div class="control-row" style="margin-top: 10px;">
+        <span>بالانس چپ / راست</span>
+        <span id="panText">وسط</span>
+      </div>
+      <input id="panSlider" type="range" min="-100" max="100" value="0" />
+    </section>
+
+    <section class="control-group">
+      <div class="control-row">
+        <span>اکولایزر هوشمند</span>
+      </div>
+      <div class="pill-group-4" id="eqGroup">
+        <button class="eq-btn selected" data-eq="flat" type="button">عادی</button>
+        <button class="eq-btn" data-eq="bass" type="button">بیس قوی</button>
+        <button class="eq-btn" data-eq="voice" type="button">شفافیت</button>
+        <button class="eq-btn" data-eq="cinema" type="button">سینمایی</button>
+      </div>
+    </section>
+
+    <section class="control-group">
+      <div class="control-row">
+        <span>تاخیر شبکه وای‌فای</span>
+      </div>
+      <div class="pill-group" id="latencyGroup">
+        <button class="mode-btn" data-ms="45" type="button">فوق‌سریع (45ms)</button>
+        <button class="mode-btn selected" data-ms="95" type="button">متعادل (95ms)</button>
+        <button class="mode-btn" data-ms="170" type="button">پایدار (170ms)</button>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-val" id="statRate">--</div>
+        <div class="stat-lbl">کیفیت</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" id="statBuf">--</div>
+        <div class="stat-lbl">بافر</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" id="statPing">--</div>
+        <div class="stat-lbl">پینگ</div>
+      </div>
+    </section>
+
+    <p class="hint">
+      برای نصب به‌صورت اپ، از منوی مرورگر گزینه <b>Add to Home Screen</b> را بزنید.
+    </p>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
