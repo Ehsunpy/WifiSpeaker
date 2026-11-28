@@ -1,0 +1,7 @@
+services:
+  wifi-speaker:
+    build: .
+    container_name: wifi-speaker-server
+    ports:
+      - "8765:8765"
+    restart: unless-stopped

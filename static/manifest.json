@@ -1,0 +1,18 @@
+{
+  "name": "اسپیکر وای‌فای",
+  "short_name": "WiFi Speaker",
+  "description": "تبدیل گوشی به اسپیکر بی‌سیم کامپیوتر از طریق وای‌فای",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
